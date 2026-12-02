@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.15.1](https://github.com/VdustR/fake-agent-wall/compare/v0.15.0...v0.15.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps-dev:** update packaging minimatch to 11.0.8 ([#121](https://github.com/VdustR/fake-agent-wall/issues/121)) ([15eed6b](https://github.com/VdustR/fake-agent-wall/commit/15eed6b07f62dbc544c824445d491d8aa940fe39))
+
 ## [0.15.0](https://github.com/VdustR/fake-agent-wall/compare/v0.14.0...v0.15.0) (2026-11-15)
 
 
