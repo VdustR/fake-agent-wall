@@ -20,3 +20,6 @@ overrides:
   'app-builder-lib@26.15.3>minimatch': 11.0.8
   # Universal's ASAR allowlist uses the retained named minimatch function.
   '@electron/universal@2.0.3>minimatch': 11.0.8
+  'app-builder-lib@26.15.3>tar': 8.0.2
+  'node-gyp@12.4.0>tar': 8.0.2
+  'cross-spawn@7.0.6': 7.1.0
