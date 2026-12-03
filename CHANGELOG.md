@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.15.2](https://github.com/VdustR/fake-agent-wall/compare/v0.15.1...v0.15.2) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps-dev:** patch desktop archive and process dependencies ([#124](https://github.com/VdustR/fake-agent-wall/issues/124)) ([2c0a338](https://github.com/VdustR/fake-agent-wall/commit/2c0a338b2b52cf207af4e07afe3e6cfac0850ce1))
+
 ## [0.15.1](https://github.com/VdustR/fake-agent-wall/compare/v0.15.0...v0.15.1) (2026-12-02)
 
 
