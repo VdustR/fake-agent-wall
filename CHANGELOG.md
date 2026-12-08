@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.15.4](https://github.com/VdustR/fake-agent-wall/compare/v0.15.3...v0.15.4) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps-dev:** update packaging cross-spawn to 7.1.2 ([#131](https://github.com/VdustR/fake-agent-wall/issues/131)) ([2757528](https://github.com/VdustR/fake-agent-wall/commit/275752807ee6c81675b912ca851957ac501e1b0b))
+
 ## [0.15.3](https://github.com/VdustR/fake-agent-wall/compare/v0.15.2...v0.15.3) (2026-12-07)
 
 
