@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.15.5](https://github.com/VdustR/fake-agent-wall/compare/v0.15.4...v0.15.5) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps-dev:** patch semver in the Electron toolchain ([#134](https://github.com/VdustR/fake-agent-wall/issues/134)) ([8fa5c4f](https://github.com/VdustR/fake-agent-wall/commit/8fa5c4f45237178e752b93640bcf35e13ae342bd))
+
 ## [0.15.4](https://github.com/VdustR/fake-agent-wall/compare/v0.15.3...v0.15.4) (2026-12-08)
 
 
